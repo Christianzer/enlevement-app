@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420034625130",
+    "project_id": "alerte-enlevement-app",
+    "storage_bucket": "alerte-enlevement-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420034625130:android:eed5f0fe01a4f470579413",
+        "android_client_info": {
+          "package_name": "com.example.alerte_enlevement_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFkSiigheusqAAYo3bhTpXM2Sci62_kWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
